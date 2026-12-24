@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-reddit
-![MuseAi Reddit hero banner](assets/hero.svg)
+
 > MuseAi Live Counts Bundle — a playful static HTML community site for sharing MuseAi prompts, creations, and workflows.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
